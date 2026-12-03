@@ -35,6 +35,7 @@
     "ResultItemActiveTailTextColor": "#0B1026",
     "ResultItemActiveIndicatorColor": "#0B1026",
     "ResultItemActiveIndicatorWidth": 4,
+    "ResultItemActiveIndicatorBorderRadius": 2,
     "ResultItemActiveIndicatorInsetLeft": 4,
     "ResultItemActiveIndicatorInsetTop": 5,
     "ResultItemActiveIndicatorInsetBottom": 5,

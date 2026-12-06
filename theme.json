@@ -66,6 +66,7 @@
     "ActionContainerDividerColor": "#2A3D66",
     "ActionContainerHeaderFontColor": "#FFD76A",
     "ActionContainerPaddingBottom": 8,
+    "ActionContainerPaddingRight": 28,
     "ActionQueryBoxBackgroundColor": "#0B1226",
     "ActionQueryBoxBorderRadius": 8,
     "ActionItemFontColor": "#E8EEF7",
@@ -184,11 +185,11 @@
     "I18n": {
         "en_US": {
             "theme_name": "Brightest Star in the Night Sky",
-            "theme_description": "Deep-blue night, a star-shaped tab at the top left, sky above and sea below, with the action menu as a golden door."
+            "theme_description": "Deep-blue night, a star-shaped tab at the top left, sky above and sea below, with a lighthouse in the action menu."
         },
         "zh_CN": {
             "theme_name": "夜空中最亮的星",
-            "theme_description": "深蓝夜色，左上角一颗星形的凸出边框，顶部是天空、底部是大海，操作菜单是一扇金色的门。"
+            "theme_description": "深蓝夜色，左上角一颗星形的凸出边框，顶部是天空、底部是大海，操作菜单是一座灯塔。"
         }
     }
 }
